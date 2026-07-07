@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بانگهێشتنامەی هاوسەرگیری شاهانە</title>
+    <meta name="description" content="بانگهێشتنامەی فەرمی هاوسەرگیری مۆدێرن و شاهانە">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Particles Canvas -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- NEW LUXURY CARD OPENING INTRO -->
+    <div id="cardOverlay" class="card-overlay">
+        <div class="luxury-box" id="luxuryBox">
+            <div class="box-cover">
+                <div class="box-seal">✨</div>
+                <h2 class="box-title">بانگهێشتنامەی هاوسەرگیری</h2>
+                <p class="box-subtitle">کرتە بکە بۆ کردنەوە</p>
+            </div>
+            <div class="box-inside">
+                <span class="gold-monogram">W</span>
+                <h3>بەخێرهاتن</h3>
+                <p>خۆشحاڵ دەبین بە بەشداربووتان لە خۆشیماندا</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <div id="mainContent" class="main-content hidden-content">
+        
+        <!-- HERO SECTION -->
+        <header class="hero-section">
+            <div class="hero-glass-card">
+                <div class="floral-decor top-decor"></div>
+                <h1 class="couple-names">
+                    <span class="name-bride">تورکمان</span>
+                    <span class="heart-pulse">❤️</span>
+                    <span class="name-groom">بیلال</span>
+                </h1>
+                <p class="invitation-text">
+                    بە هاوبەشی خێزانەکانمان، بە دڵخۆشی و شانازییەوە بانگهێشتت دەکەین بۆ بەشداری لە ڕۆژی هاوسەرگیریمان و گۆڕینەوەی پەیمانی دڵسۆزیمان.
+                </p>
+                <div class="floral-decor bottom-decor"></div>
+            </div>
+        </header>
+
+        <!-- COUNTDOWN SECTION -->
+        <section class="countdown-section">
+            <h2 class="section-title">ساتەکاتی دەستپێکردن</h2>
+            <div class="countdown-container" id="countdown" data-target-date="2026-07-17T18:00:00">
+                <div class="time-block">
+                    <span id="days" class="time-number">00</span>
+                    <span class="time-label">ڕۆژ</span>
+                </div>
+                <div class="time-block">
+                    <span id="hours" class="time-number">00</span>
+                    <span class="time-label">کاتژمێر</span>
+                </div>
+                <div class="time-block">
+                    <span id="minutes" class="time-number">00</span>
+                    <span class="time-label">خولەک</span>
+                </div>
+                <div class="time-block">
+                    <span id="seconds" class="time-number">00</span>
+                    <span class="time-label">چرکە</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- EVENT DETAILS SECTION -->
+        <section class="details-section">
+            <h2 class="section-title">زانیارییەکانی بۆنەکە</h2>
+            <div class="details-grid">
+                
+                <div class="detail-card scroll-reveal">
+                    <div class="card-icon">📅</div>
+                    <h3>بەروار</h3>
+                    <p>هەینی ١٧ی تەمووز ٢٠٢٦</p>
+                </div>
+
+                <div class="detail-card scroll-reveal">
+                    <div class="card-icon">🕒</div>
+                    <h3>کات</h3>
+                    <p>کاتژمێر ٦:٠٠ی ئێوارە</p>
+                </div>
+
+                <div class="detail-card scroll-reveal">
+                    <div class="card-icon">🏛</div>
+                    <h3>هۆڵ</h3>
+                    <p>هۆڵی اوتار</p>
+                </div>
+
+                <div class="detail-card scroll-reveal">
+                    <div class="card-icon">📍</div>
+                    <h3>ناونیشان</h3>
+                    <p>شەقامی سەرەکی، هەولێر-کەرکوک،نزیک شەقامی ١٢٠مەترین</p>
+                </div>
+
+            </div>
+
+            <!-- Google Maps CTA -->
+            <div class="maps-container scroll-reveal">
+                <a href="https://maps.app.goo.gl/iy2e1hhLyAGRctP28" target="_blank" rel="noopener noreferrer" class="btn-maps">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    کردنەوە لە ڕێگەی Google Maps
+                </a>
+            </div>
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="main-footer">
+            <p>سوپاس بۆ بەشداری لە خۆشی ڕۆژی تایبەتی ئێمە.</p>
+            <div class="footer-heart">❤️</div>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
